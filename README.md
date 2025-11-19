@@ -23,22 +23,30 @@ A continuación, se detalla la información incluida dentro de cada carpeta y ar
 Este archivo contiene un conjunto de registros relacionados con ventas realizadas.
 Incluye información organizada en columnas como:
 
-- Identificador de la venta
-- Fecha de la transacción
-- Producto vendido
-- Cantidad adquirida
-- Monto total correspondiente
+- `ID_Cliente`: Identificador único del cliente.  
+- `Apellido`: Apellido del cliente.  
+- `Nombre`: Nombre del cliente.  
+- `Email`: Correo electrónico del cliente.  
+- `Telefono`: Número de contacto del cliente.  
+- `Ciudad`: Ciudad de residencia.  
+- `Estatus`: Activo/Inactivo.  
+- `Fecha_Registro`: Fecha de registro en el sistema.  
+- `Edad`: Edad del cliente.  
+- `Cedula`: Número de cédula del cliente.
 
-Estos datos permiten visualizar una estructura típica para el manejo y control de ventas dentro de un sistema o actividad administrativa.
+Actualmente, el archivo contiene **10 clientes** con información completa, lista para análisis o relacionar con ventas.
 
-### 3.2. datos_clientes/clientes.csv
+### 3.2. datos_ventas/ventas.csv
 
-Archivo que reúne información básica correspondiente a distintos clientes.
-La estructura incluye datos como:
+Este archivo contiene registros de ventas realizadas por los clientes.  
+Las columnas incluidas son:
 
-- Identificador del cliente
-- Nombre completo
-- Correo electrónico
-- Estatus del cliente
+- `ID_Venta`: Identificador único de la venta.  
+- `ID_Cliente`: Identificador del cliente que realizó la compra.  
+- `Fecha`: Fecha en que se realizó la transacción.  
+- `Producto`: Nombre del producto vendido.  
+- `Cantidad`: Cantidad de unidades adquiridas.  
+- `Precio_Unitario`: Precio por unidad del producto (en dólares, `$`).  
+- `Monto_Total`: Total de la venta (Cantidad × Precio_Unitario, en `$`).
 
-Este tipo de información es común en procesos donde se requiere registrar o relacionar clientes con actividades o transacciones realizadas.
+Actualmente, el archivo contiene **15 ventas** asociadas a los clientes del repositorio. Los precios están expresados en dólares para mayor claridad.
